@@ -1,0 +1,17 @@
+Made to run on python 3.11.9
+
+Install dependencies with:
+pip install -r requirements.txt
+
+To run the backend, use:
+python backend/app.py
+
+To run the frontend, use:
+python client/main.py
+
+To run tests, use:
+./run_tests.sh
+
+Admin login credentials:
+Username: admin
+Password: admin
